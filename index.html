@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ILS Collectives | Designing digital success stories</title>
+    <meta name="description" content="We create powerful digital experiences, content, and growth strategies.">
+    <!-- Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Favicon -->
+    <link rel="icon" href="ils_collectives_logo.png" type="image/png">
+</head>
+<body>
+    <!-- Mouse Glow -->
+    <div class="cursor-glow"></div>
+
+    <!-- Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="brand-wrapper">
+                <div class="brand-logo-text">
+                    <!-- Add your ILS Media logo here -->
+                    <!-- ILS Logo -->
+                    <img src="ils_collectives_logo.png" alt="ILS Logo" class="nav-logo">
+                    <a href="#" class="logo">ILS <span>Collectives</span></a>
+                </div>
+                <span class="brand-subtitle">A Unit of EV Groups</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#careers" class="nav-link">Careers</a>
+                <a href="#contact" class="nav-link">Contact Us</a>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-nav">
+        <div class="close-menu"><i class="fa-solid fa-xmark"></i></div>
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#services" class="mobile-link">Services</a>
+        <a href="#portfolio" class="mobile-link">Portfolio</a>
+        <a href="#careers" class="mobile-link">Careers</a>
+        <a href="#contact" class="mobile-link">Contact Us</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">DESIGNING DIGITAL<br>SUCCESS STORIES.</h1>
+            <p class="hero-subtext">We design perfect brand strategies that changes the brand you look for your business.</p>
+            <a href="#portfolio" class="cta-btn magnetic-btn">Explore Now<div class="btn-glow"></div></a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <!-- Add brand/story related image -->
+        <div class="container">
+            <div class="about-intro block-reveal">
+                <h2 class="section-title">About ILS Collectives</h2>
+                <p class="section-desc">Every hill rises. Every brand has a peak.We are the force that takes you there — through bold branding, powerful video, and PR that makes noise.ILS Collectives. A creative unit of EV Groups. Built to elevate. Built to grow.</p>
+            </div>
+
+            <div class="vision-mission">
+                <div class="vm-card glass-card block-reveal delay-1">
+                    <div class="vm-icon"><i class="fa-solid fa-eye"></i></div>
+                    <h3>Our Vision</h3>
+                    <p>To rise like hills — endlessly growing, impossible to ignore.We see a future where every brand we touch becomes a landmark.</p>
+                </div>
+                <div class="vm-card glass-card block-reveal delay-2">
+                    <div class="vm-icon"><i class="fa-solid fa-rocket"></i></div>
+                    <h3>Our Mission</h3>
+                    <p>We create. We elevate. We make noise.Branding, video, and PR — one collective, one goal: your peak.</p>
+                </div>
+            </div>
+
+            <!-- Stats -->
+            <div class="stats-container block-reveal">
+                <div class="stat-item">
+                    <h3 class="stat-number" data-target="50">0</h3>
+                    <span class="stat-plus">+</span>
+                    <p class="stat-label">Clients</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number" data-target="50">0</h3>
+                    <span class="stat-plus">L+</span>
+                    <p class="stat-label">Views Generated</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number" data-target="99.9">0</h3>
+                    <span class="stat-plus">%</span>
+                    <p class="stat-label">Growth Delivered</p>
+                </div>
+            </div>
+
+            <!-- Team Carousel -->
+            <div class="team-section block-reveal">
+                <h3 class="subsection-title">Meet Our Team</h3>
+                <!-- Add team member image here -->
+                <div class="carousel-wrapper">
+                    <button class="carousel-btn prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                    <div class="team-carousel">
+                        <div class="team-track">
+                            <div class="team-card">
+                                <div class="member-img">
+                                    <img src="Pravin_CEO.jpeg" alt="Pravin_CEO">
+                                </div>
+                                <h4>Pravin</h4>
+                                <p>CEO/FOUNDER</p>
+                            </div>
+                            <div class="team-card">
+                                <div class="member-img">
+                                    <img src="Kiruthiga_CD.jpeg" alt="Marcus Reed">
+                                </div>
+                                <h4>Kiruthiga</h4>
+                                <p>Creative Director</p>
+                            </div>
+                            <div class="team-card">
+                                <div class="member-img">
+                                    <img src="Sreeman_BDE.jpeg" alt="Sreeman_BDE">
+                                </div>
+                                <h4>Sreeman</h4>
+                                <p>Business Development Executive</p>
+                            </div>
+                            <div class="team-card">
+                                <div class="member-img">
+                                    <div class="img-placeholder" style="background: linear-gradient(135deg, #0f172a, #1e293b);"></div>
+                                </div>
+                                <h4>Sophie Tran</h4>
+                                <p>SEO Specialist</p>
+                            </div>
+                            <div class="team-card">
+                                <div class="member-img">
+                                    <img src="Avinash_CW.png" alt="Avinash_CW">
+                                </div>
+                                <h4>Avinash</h4>
+                                <p>Content Creator</p>
+                            </div>
+                            <div class="team-card">
+                                <div class="member-img">
+                                    <div class="img-placeholder" style="background: linear-gradient(135deg, #0f172a, #1e293b);"></div>
+                                </div>
+                                <h4>Marcus Reed</h4>
+                                <p>Editor</p>
+                            </div>
+                            <div class="team-card">
+                                <div class="member-img">
+                                    <div class="img-placeholder" style="background: linear-gradient(135deg, #0f172a, #1e293b);"></div>
+                                </div>
+                                <h4>Marcus Reed</h4>
+                                <p>Social Media Specialist</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-btn next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Testimonials -->
+            <div class="testimonials-section block-reveal">
+                <h3 class="subsection-title">Client Success</h3>
+                <div class="testimonial-carousel">
+                    <div class="testimonial-track">
+                        <div class="testimonial-card glass-card">
+                            <div class="stars">★★★★★</div>
+                            <p class="feedback">"Working with ILS Collectives completely changed how our brand is perceived. They didn’t just design visuals — they actually understood our story and translated it into a strong identity. From logo to tone, everything feels premium and consistent now. We’ve started getting better client attention just because of this upgrade"</p>
+                            <h4 class="client-name">- Sarah Jenkins, TechNova</h4>
+                        </div>
+                        <div class="testimonial-card glass-card">
+                            <div class="stars">★★★★★</div>
+                            <p class="feedback">"Their video production team is next level. The way they handled concept, shoot, and editing was super smooth. What impressed me most is how they captured emotions and storytelling — not just random clips. The final video felt cinematic and professional. Definitely worth it"</p>
+                            <h4 class="client-name">- David Chen, Apex Solutions</h4>
+                        </div>
+                        <div class="testimonial-card glass-card">
+                            <div class="stars">★★★★★</div>
+                            <p class="feedback">"I honestly didn’t expect this level of quality. The photos came out clean, sharp, and very aesthetic. They know how to use lighting and angles perfectly. Even our team, who usually feel awkward in front of camera, looked natural. That says a lot about their direction skills."</p>
+                            <h4 class="client-name">- Emily Stone, Origin Brands</h4>
+                        </div>
+                        <div class="testimonial-card glass-card">
+                            <div class="stars">★★★★★</div>
+                            <p class="feedback">"We started seeing results within a few weeks. Our website traffic improved, and we began ranking for keywords we struggled with earlier. They explained everything clearly and didn’t overpromise — just delivered consistent results. Very reliable team for SEO."</p>
+                            <h4 class="client-name">- Michael Scott, Paper Co.</h4>
+                        </div>
+                        <div class="testimonial-card glass-card">
+                            <div class="stars">★★★★★</div>
+                            <p class="feedback">"Their digital marketing strategy actually works. Instead of just running ads, they focused on targeting the right audience. We saw better engagement and genuine leads, not just numbers. It feels like they treat your business like their own."</p>
+                            <h4 class="client-name">- Michael Scott, Paper Co.</h4>
+                        </div>
+                        <div class="testimonial-card glass-card">
+                            <div class="stars">★★★★★</div>
+                            <p class="feedback">"The website they built for us is fast, clean, and looks premium on all devices. They paid attention to small details like animations and user experience. It doesn’t just look good — it performs well too. Our customers have even complimented the site."</p>
+                            <h4 class="client-name">- Michael Scott, Paper Co.</h4>
+                        </div>
+                    </div>
+                    <div class="testimonial-dots"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <!-- Add service-related icons or visuals -->
+        <div class="container">
+            <h2 class="section-title block-reveal">Our Expertise</h2>
+            <div class="services-grid">
+                <div class="service-card glass-card block-reveal">
+                    <i class="fa-solid fa-fingerprint service-icon"></i>
+                    <h3>Branding Partner</h3>
+                    <p>Provide end-to-end brand strategy, identity design, and positioning to help businesses build a strong and consistent brand presence across all platforms.</p>
+                </div>
+
+                <div class="service-card glass-card block-reveal delay-1">
+                    <i class="fa-solid fa-microphone service-icon"></i>
+                    <h3>Public Relations (Business / Personal)</h3>
+                    <p>Manage brand reputation and visibility through media coverage, press releases, and strategic communication for both businesses and individuals.</p>
+                </div>
+
+                <div class="service-card glass-card block-reveal">
+                    <i class="fa-solid fa-video service-icon"></i>
+                    <h3>Video Production</h3>
+                    <p>Cinematic storytelling, from story boarding to post-production, delivering stunning visuals.</p>
+                </div>
+                
+                <div class="service-card glass-card block-reveal delay-1">
+                    <i class="fa-solid fa-camera service-icon"></i>
+                    <h3>Photography</h3>
+                    <p>High-end studio photography that highlights the true essence and premium feel of your Events.</p>
+                </div>
+
+                <div class="service-card glass-card block-reveal delay-2">
+                    <i class="fa-solid fa-chart-line service-icon"></i>
+                    <h3>SEO</h3>
+                    <p>Elevating search rankings through advanced technical optimizations and high-authority link building.</p>
+                </div>
+                <div class="service-card glass-card block-reveal delay-2">
+                    <i class="fa-solid fa-code service-icon"></i>
+                    <h3>Web Development</h3>
+                    <p>Design and develop responsive, high-performance websites tailored to business goals, ensuring scalability, speed, and user-friendly experience.</p>
+                </div>
+
+
+
+                <div class="service-card glass-card block-reveal">
+                    <i class="fa-solid fa-mobile-screen-button service-icon"></i>
+                    <h3>App Development</h3>
+                    <p>Build custom mobile applications with intuitive UI/UX, optimized performance, and seamless functionality for both Android and iOS platforms.</p>
+                </div>
+                
+                <div class="service-card glass-card block-reveal delay-1">
+                    <i class="fa-solid fa-share-nodes service-icon"></i>
+                    <h3>Digital Marketing</h3>
+                    <p>Data-driven marketing strategies to increase brand awareness, engage audiences, and drive high-quality conversions for your business.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <h2 class="section-title text-center block-reveal">Featured Work</h2>
+        <div class="portfolio-showcase block-reveal">
+            <div class="portfolio-item">
+                <img src="Food.png" alt="food">
+                <div class="portfolio-overlay">
+                    <h3>Neon Dreams</h3>
+                    <p>Video Campaign</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <img src="Product.png" alt="Product">
+                <div class="portfolio-overlay">
+                    <h3>Aero Tech</h3>
+                    <p>Digital Strategy</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <img src="Kids_photography.png" alt="kids">
+                <div class="portfolio-overlay">
+                    <h3>Lumina Wear</h3>
+                    <p>Product Photography</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-img" style="background: linear-gradient(315deg, #05070a, #001122);"></div>
+                <div class="portfolio-overlay">
+                    <h3>Horizon Group</h3>
+                    <p>Complete Branding</p>
+                </div>
+            </div>
+        </div>
+        <div class="portfolio-nav">
+            <button class="portfolio-arrow prev-pf"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="portfolio-arrow next-pf"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- Careers Section -->
+    <section id="careers" class="careers">
+        <!-- Optional: add work culture image -->
+        <div class="container text-center block-reveal">
+            <h2 class="section-title">Join Our Team</h2>
+            <p class="section-desc max-w-sm" style="margin-bottom: 3rem;">We are always looking for visionary creators, strategists, and technologists. Build the future of digital media with us.</p>
+            <div class="careers-list">
+                <div class="career-item glass-card">
+                    <h3 class="role-title">Performance Marketer</h3>
+                    <!-- Paste your Google Form link here for Performance Marketer -->
+                    <a href="#" target="_blank" class="cta-btn magnetic-btn">Apply Now<div class="btn-glow"></div></a>
+                </div>
+                <div class="career-item glass-card">
+                    <h3 class="role-title">Social Media Strategist</h3>
+                    <!-- Paste your Google Form link here for Social Media Strategist -->
+                    <a href="#" target="_blank" class="cta-btn magnetic-btn">Apply Now<div class="btn-glow"></div></a>
+                </div>
+                <div class="career-item glass-card">
+                    <h3 class="role-title">Video Editor & Motion Designer</h3>
+                    <!-- Paste your Google Form link here for Video Editor & Motion Designer -->
+                    <a href="#" target="_blank" class="cta-btn magnetic-btn">Apply Now<div class="btn-glow"></div></a>
+                </div>
+                <div class="career-item glass-card">
+                    <h3 class="role-title">SEO Specialist</h3>
+                    <!-- Paste your Google Form link here for SEO Specialist -->
+                    <a href="#" target="_blank" class="cta-btn magnetic-btn">Apply Now<div class="btn-glow"></div></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <!-- Optional: add minimal background visual -->
+        <div class="container">
+            <div class="contact-content block-reveal">
+                <div class="contact-text">
+                    <h2 class="section-title">Let's Build<br><span class="text-blue">Together.</span></h2>
+                    <p class="section-desc">Partner with ILS Collectives to elevate your digital presence to unseen heights.</p>
+                </div>
+                <div class="contact-form-wrapper glass-card">
+                    <form class="contact-form">
+                        <div class="input-group">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name">Your Name</label>
+                            <div class="line-glow"></div>
+                        </div>
+                        <div class="input-group">
+                            <input type="text" id="phone number" required placeholder=" ">
+                            <label for="name">Phone Number</label>
+                            <div class="line-glow"></div>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" required placeholder=" ">
+                            <label for="email">Email Address</label>
+                            <div class="line-glow"></div>
+                        </div>
+                        <div class="input-group custom-dropdown-group">
+                            <select id="service" required style="display: none;">
+                                <option value="" disabled selected>Select a Service</option>
+                                <option value="Branding Partner">Branding Partner</option>
+                                <option value="Public Relation">Public Relation</option>
+                                <option value="Video Production">Video Production</option>
+                                <option value="SEO">SEO</option>
+                                <option value="Digital Marketing">Digital Marketing</option>
+                                <option value="Web Development">Web Development</option>
+                                <option value="App Development">App Development</option>
+                            </select>
+                            <div class="custom-select-ui">
+                                <div class="custom-select-trigger">
+                                    <span class="trigger-text">Select a Service</span>
+                                    <i class="fa-solid fa-chevron-down trigger-icon"></i>
+                                </div>
+                                <div class="custom-select-options glass-panel">
+                                    <div class="custom-option" data-value="Branding Partner">Branding Partner</div>
+                                    <div class="custom-option" data-value="Public Relation">Public Relation</div>
+                                    <div class="custom-option" data-value="Video Production">Video Production</div>
+                                    <div class="custom-option" data-value="SEO">SEO</div>
+                                    <div class="custom-option" data-value="Digital Marketing">Digital Marketing</div>
+                                    <div class="custom-option" data-value="Web Development">Web Development</div>
+                                    <div class="custom-option" data-value="App Development">App Development</div>
+                                </div>
+                            </div>
+                            <div class="line-glow"></div>
+                        </div>
+                        <div class="input-group">
+                            <textarea id="message" required placeholder=" " rows="3"></textarea>
+                            <label for="message">Project Details</label>
+                            <div class="line-glow"></div>
+                        </div>
+                        <button type="submit" class="submit-btn magnetic-btn">Send Message<div class="btn-glow"></div></button>
+                    </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo-row">
+                        <!-- INSERT ILS LOGO HERE -->
+                        <div class="footer-logo-row">
+                        <!-- LEFT: EV GROUPS LOGO -->
+                        <img src="ils_collectives_logo.png" alt="EV Groups logo" class="ils-logo-footer">
+
+                        <!-- CENTER: TEXT -->
+                        <div class="brand-wrapper">
+                            <a href="#" class="logo">ILS <span>Collectives</span></a>
+                            <span class="brand-subtitle">A Unit of EV Groups</span>
+                        </div>
+                        <!-- RIGHT: ILS LOGO -->
+                        <img src="EV_Groups_logo.png" alt="EV Groups logo" class="ils-logo-footer">
+                        </div>
+                    </div>
+                    <p class="footer-desc"> Designing digital success stories.</p>
+                    <div class="social-links">
+                        <!-- Add Instagram link here -->
+                        <a href="https://instagram.com" target="_blank" class="social-icon magnetic-btn"><i class="fa-brands fa-instagram"></i></a>
+                        <!-- Add LinkedIn link here -->
+                        <a href="https://linkedin.com" target="_blank" class="social-icon magnetic-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <!-- Add YouTube link here -->
+                        <a href="https://youtube.com" target="_blank" class="social-icon magnetic-btn"><i class="fa-brands fa-youtube"></i></a>
+                        <!-- Add Threads link here -->
+                        <a href="https://threads.net" target="_blank" class="social-icon magnetic-btn"><i class="fa-brands fa-threads"></i></a>
+                        <!-- Add Facebook link here -->
+                        <a href="https://facebook.com" target="_blank" class="social-icon magnetic-btn"><i class="fa-brands fa-facebook-f"></i></a>
+                        <!-- Add WhatsApp link here -->
+                        <a href="https://wa.me/1234567890" target="_blank" class="social-icon magnetic-btn"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Direct Links</h4>
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#portfolio">Portfolio</a>
+                    <a href="#careers">Careers</a>
+                </div>
+                <div class="footer-locations">
+                    <h4>Available In</h4>
+                    <ul>
+                        <li>Pondicherry</li>
+                        <li>Coimbatore</li>
+                        <li>Chennai</li>
+                        <li>Bangalore</li>
+                        <li>Kerala</li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <a href="mailto:support@ilscollectives.com" class="email-link">support@ilscollectives.com</a>
+                    <p><a href="tel:+917708422420" style="color: inherit; text-decoration: none; user-select: auto; cursor: text;">+91 7708422420</a></p>
+                    <p><a href="tel:+917904530400" style="color: inherit; text-decoration: none; user-select: auto; cursor: text;">+91 7904530400</a></p>
+                    <a href="https://www.google.com/maps?q=No:+45+1+st+floor,+3rd+cross+st,+Venkata+Nagar,+Puducherry-+605011" target="_blank">
+</a>
+
+                    <p style="color: var(--text-silver); margin-top: 0.8rem;"><a href="https://www.google.com/maps?q=No:+45+1+st+floor,+3rd+cross+st,+Venkata+Nagar,+Puducherry-+605011" target="_blank" style="color: inherit; text-decoration: none; user-select: auto;">Address: No: 45 1 st floor, 3rd cross st, Venkata Nagar, Puducherry- 605011</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ILS Collectives. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/917904530400?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20your%20services." target="_blank" class="whatsapp-float">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    
+    <!-- Chatbot Integration -->
+    <div class="chatbot-container">
+        <div class="chatbot-window glass-card">
+            <div class="chatbot-header">
+                <div class="chatbot-title">
+                    <i class="fa-solid fa-robot"></i> ILS Collectives Assistant
+                </div>
+                <button class="chatbot-close"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="chatbot-body">
+                <div class="chat-msg bot-msg">
+                    <p>Hi there! 👋 How can we help you elevate your digital presence today?</p>
+                </div>
+                <!-- Interactive options will be injected here by JS -->
+            </div>
+            <div class="chatbot-input-area">
+                <input type="text" placeholder="Type your message..." id="chat-input" disabled>
+                <button id="chat-send" disabled><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </div>
+        <button class="chatbot-toggle magnetic-btn">
+            <i class="fa-solid fa-comment-dots"></i>
+            <div class="btn-glow"></div>
+        </button>
+    </div>
+
+
+
+    <!-- Scripts -->
+    <!-- GSAP Core -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Lenis for smooth scroll -->
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
